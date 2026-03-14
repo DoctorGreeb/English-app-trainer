@@ -257,7 +257,7 @@ class GrammarQuestApp {
     }
 
     renderGrammar() {
-    return GrammarRules.map(rule => `   // Было: DataManager.grammarRules
+    return GrammarRules.map(rule => `
         <div class="card">
             <h3 class="text-xl font-bold mb-2">${rule.title}</h3>
             <p>${rule.rule}</p>
