@@ -1,0 +1,57 @@
+/* styles/trainer.css */
+.trainer-card {
+    background: #1e293b;
+    padding: 24px;
+    border-radius: 16px;
+}
+
+.trainer-input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 2px solid #4f46e5;
+    background: #0f172a;
+    color: white;
+    font-size: 1rem;
+    margin: 16px 0;
+}
+
+.trainer-input:focus {
+    outline: none;
+    border-color: #fcd34d;
+}
+
+.trainer-input:read-only {
+    background: #334155;
+    border-color: #6366f1;
+    cursor: default;
+}
+
+.trainer-button {
+    width: 100%;
+    padding: 14px;
+    border-radius: 8px;
+    background: #4f46e5;
+    color: white;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.trainer-button:hover:not(:disabled) {
+    background: #6366f1;
+}
+
+.trainer-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.trainer-feedback {
+    margin-top: 16px;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
